@@ -7,7 +7,7 @@ $inputNilai = readline("Masukkan Nilai Akhir Anda (0-100) :" );
 
 // Memastikan input berupa angka dan berada pada rentang 0-100
 if (!is_numeric($inputNilai) || $inputNilai < 0 || $inputNilai > 100) {
-    echo "Error: Data Yang Anda Masukkan Tidak Valid!!";
+    echo "Nilai tidak valid! Masukkan angka 0-100";
     exit;
 }
 
